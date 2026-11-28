@@ -1,0 +1,7 @@
+node_modules
+dist
+.gg
+*.log
+.vite
+.env
+.env.*

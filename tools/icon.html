@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8" />
+<title>Icoon renderen</title>
+<style>
+  html, body { margin: 0; background: #222; }
+  #icon { width: 512px; height: 512px; position: relative; overflow: hidden; background: radial-gradient(circle at 50% 30%, #3a79d4, #0b2447 75%); }
+  #icon .sun { position: absolute; left: 50%; top: 53%; width: 340px; height: 340px; transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(circle, #fff0a8 0%, #ffd45c 55%, rgba(255,212,92,0) 72%); }
+  #icon .m { position: absolute; left: 50%; top: 52%; transform: translate(-50%, -50%); }
+</style>
+</head>
+<body>
+<div id="icon"><div class="sun"></div><div class="m" id="m"></div></div>
+<script type="module">
+  import { createRoot } from 'react-dom/client';
+  import { createElement } from 'react';
+  import { Mascot } from '/src/components/Mascot.tsx';
+  createRoot(document.getElementById('m')).render(createElement(Mascot, { mood: 'happy', size: 380 }));
+</script>
+</body>
+</html>
